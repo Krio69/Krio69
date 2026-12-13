@@ -88,6 +88,6 @@
 
 ## ✨ Goal
 
-To become a **Full-Stack AI Engineer** and build intelligent real-world systems.
+To become a **Full-Stack AI Engineer** and build intelligent real-world systems and technology.
 
 ---
