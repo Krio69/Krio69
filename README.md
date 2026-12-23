@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=00FF41&center=true&vCenter=true&width=700&lines=%3E+Initializing+session...;%3E+Access+granted.;%3E+Hi%2C+I'm+Kripesh+Bhele;%3E+Web+Developer+%7C+AI+%26+Data+Enthusiast" alt="Hi, I'm Kripesh Bhele. Web Developer, AI and Data Enthusiast." />
 </a>
 
-**Computer Engineering Student &nbsp;·&nbsp; Web Developer &nbsp;·&nbsp; AI & Data Enthusiast**
+**Computer Engineer &nbsp;·&nbsp; Web Developer &nbsp;·&nbsp; AI & Data Enthusiast**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FF41)](https://www.kripeshbhele.com.np)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logoColor=00FF41)](https://www.linkedin.com/in/kripesh-bhele-74b4612bb/)
