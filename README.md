@@ -18,7 +18,7 @@
 
 ```yaml
 name:       Kripesh Bhele
-role:       Computer Engineering Student (8th Semester)
+role:       Systems Tinkerer. Building and breaking things on the web.
 learning:   [AI/ML, Data Analysis, System Design]
 interests:  [Web Development, Computer Vision, Automation]
 building:   Real-world academic and personal projects
